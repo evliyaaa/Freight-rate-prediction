@@ -1,0 +1,51 @@
+{
+  "best": "linear+cat",
+  "incumbent": "huber+linear",
+  "diverged": [],
+  "n_test_loads": 28488,
+  "bootstrap_vs_incumbent": {
+    "mean_pp": -0.042701371155458134,
+    "lo": -0.04953834972090946,
+    "hi": -0.03584574040472203,
+    "share_loads_a_better": 0.531592249368155,
+    "per_fold_win": {
+      "2025-05..2025-07": 0.45742346672239054,
+      "2025-07..2025-09": 0.5896414342629482,
+      "2025-09..2025-11": 0.54824608167182
+    }
+  },
+  "checks": {
+    "significant": true,
+    "deploy_fold_ok": true,
+    "unseen_ok": true
+  },
+  "chosen": "linear+cat",
+  "reason": "Lowest mean MAPE, significant gain, no regression on Sep-Oct or unseen cities.",
+  "runner_up": "huber+linear+cat",
+  "bootstrap_vs_runner_up": {
+    "mean_pp": -0.00796267846197965,
+    "lo": -0.010935195031571185,
+    "hi": -0.0049086023130632825,
+    "share_loads_a_better": 0.507722549845549,
+    "per_fold_win": {
+      "2025-05..2025-07": 0.4673492842963118,
+      "2025-07..2025-09": 0.5431956384986371,
+      "2025-09..2025-11": 0.5128478515833245
+    }
+  },
+  "chosen_members": [
+    "linear",
+    "cat"
+  ],
+  "fit_seconds_6_backtest_fits": {
+    "huber": 37.36502742767334,
+    "linear": 22.90200400352478,
+    "cat": 1877.752292394638,
+    "cat_huber": 2353.026923418045
+  },
+  "incident_cat_huber": {
+    "mape_before_fix": 497.4580111717417,
+    "worst_ratio_before_fix": 107942.9163951382,
+    "mape_after_fix": 2.2210599458635527
+  }
+}

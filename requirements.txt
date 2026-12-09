@@ -1,0 +1,8 @@
+# scorer (provided)
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<4
+# model
+lightgbm>=4.3,<5
+catboost>=1.2,<2
+scipy>=1.11

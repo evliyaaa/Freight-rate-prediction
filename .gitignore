@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# assessment brief (not part of the solution)
+/*.pdf
+# large intermediate output of `compare run` (summary kept in artifacts/model_comparison.csv + model_choice.json)
+artifacts/model_comparison_preds*.csv
